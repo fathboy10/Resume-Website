@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Website</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ======= NAVBAR ======= -->
+  <nav class="navbar">
+    <a href="#home" class="logo">M<span>F</span>R</a>
+    <button class="menu-toggle" aria-label="Buka menu">&#9776;</button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#about">ABOUT ME</a></li>
+      <li><a href="#resume">RESUME</a></li>
+      <li><a href="#services">SERVICES</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <!-- ======= HEADER / HERO ======= -->
+  <section id="home">
+    <div class="container">
+      <img class="foto-lingkaran"
+           src="WhatsApp Image 2026-12-16 at 19.03.52.jpeg"
+           alt="Foto profil">
+      <h1>Muhammad Fathur Rizqy</h1>
+      <p class="deskripsi">
+        Mahasiswa Teknik Informatika yang berfokus pada pengembangan web.
+        Fokus pada HTML semantik, CSS rapi, dan interaksi JavaScript sederhana.
+      </p>
+    </div>
+  </section>
+
+  <!-- ======= ABOUT ======= -->
+  <section id="about">
+    <div class="container">
+      <div class="baris">
+        <div>
+          <h2>About Me</h2>
+          <p class="keterangan">Singkat tentang saya</p>
+        </div>
+        <div>
+          <p>Saya merupakan mahasiswa Teknik Informatika yang memiliki ketertarikan pada bidang
+             teknologi, khususnya Web Development, Internet of Things (IoT), dan Cybersecurity. 
+             Saya senang mempelajari hal baru, mengembangkan keterampilan, serta mengeksplorasi 
+             teknologi untuk menciptakan solusi yang bermanfaat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= RESUME ======= -->
+  <section id="resume">
+    <div class="container">
+      <div class="baris">
+        <div>
+          <h2>Work Experience</h2>
+          <p class="keterangan">Pengalaman kerja</p>
+        </div>
+        <div>
+          <div class="entry" style="border-top:1px solid var(--garis)">
+            <div>
+              <h3>Front End Developer &middot; Freelance</h3>
+            </div>
+            <ul>
+              <li>Membangun layout responsif dengan HTML5 dan CSS3.</li>
+              <li>Mengubah desain menjadi halaman web yang interaktif.</li>
+              <li>Mengoptimalkan kecepatan loading dan SEO dasar.</li>
+            </ul>
+          </div>
+          <div class="entry">
+            <div>
+              <h3>Web Designer &middot; abc company</h3>
+            </div>
+            <ul>
+              <li>Membuat mockup dan desain antarmuka sederhana.</li>
+              <li>Menangani revisi desain bersama klien.</li>
+              <li>Menyiapkan aset gambar untuk website.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="baris">
+        <div>
+          <h2>Education</h2>
+          <p class="keterangan">Pendidikan</p>
+        </div>
+        <div>
+          <div class="edu" style="border-top:1px solid var(--garis)">
+            <div class="logo-sekolah"><i class="fas fa-school"></i></div>
+            <div>
+              <h3>SD</h3>
+              <p>SDN 41 Samaenre &middot; Sinjai Selatan</p>
+            </div>
+            <div class="tahun">2013 &ndash; 2019</div>
+          </div>
+          <div class="edu">
+            <div class="logo-sekolah"><i class="fas fa-book-open"></i></div>
+            <div>
+              <h3>SMP</h3>
+              <p>PPTQ Wadil Qurra' &middot; Parangloe</p>
+            </div>
+            <div class="tahun">2019 &ndash; 2022</div>
+          </div>
+          <div class="edu">
+            <div class="logo-sekolah"><i class="fas fa-graduation-cap"></i></div>
+            <div>
+              <h3>SMA</h3>
+              <p>SMAIT VTHQ Malino &middot; Tinggimoncong</p>
+            </div>
+            <div class="tahun">2022 &ndash; 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SERVICES ======= -->
+  <section id="services">
+    <div class="container">
+      <div class="baris" style="border-bottom:0;padding-bottom:0">
+        <div>
+          <h2>My Offered Services</h2>
+          <p class="keterangan">Keahlian utama</p>
+        </div>
+        <div class="keahlian">
+          <div>
+            <h3>Graphics</h3>
+            <ul>
+              <li>Photoshop</li>
+              <li>Illustrator</li>
+              <li>Logo Design</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Marketing</h3>
+            <ul>
+              <li>SEO</li>
+              <li>Google Ads</li>
+              <li>Content Management</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Development</h3>
+            <ul>
+              <li>HTML & CSS</li>
+              <li>JavaScript</li>
+              <li>Responsive Web</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CONTACT ======= -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="judul">Contact Me</h2>
+      <p class="subjudul">Hubungi saya untuk proyek atau kerja sama.</p>
+      <div class="kontak-grid">
+        <div><i class="fas fa-envelope"></i><span>muhfathh10@email.com</span></div>
+        <div><i class="fab fa-whatsapp"></i><span>+628531403457</span></div>
+        <div><i class="fab fa-instagram"></i><span>@pathhurr</span></div>
+      </div>
+      <div>
+        <a href="#" class="tombol" id="btnResume">&#128196; Resume</a>
+        <a href="#contact" class="tombol">&#128640; Hire Me</a>
+      </div>
+      <footer><p>Made with &#9829; by Easy Tutorials</p></footer>
+    </div>
+  </section>
+
+  <button id="keAtas" title="Kembali ke atas">&uarr;</button>
+</body>
+</html>
